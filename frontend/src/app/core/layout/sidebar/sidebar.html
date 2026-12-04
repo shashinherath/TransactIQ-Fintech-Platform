@@ -12,7 +12,16 @@
     <div>
       <p class="text-xs font-semibold text-slate-500 uppercase mb-3">Overview</p>
 
-      <div class="bg-blue-600 text-white px-3 py-2 rounded-lg">Dashboard</div>
+      <div class="bg-blue-600 text-white px-3 py-2 rounded-lg">
+        <a
+          routerLink="/dashboard"
+          routerLinkActive="bg-blue-600 text-white"
+          [routerLinkActiveOptions]="{ exact: true }"
+          class="block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 transition-colors"
+        >
+          Dashboard
+        </a>
+      </div>
     </div>
 
     <!-- Management -->
@@ -20,7 +29,15 @@
       <p class="text-xs font-semibold text-slate-500 uppercase mb-3">Management</p>
 
       <div class="space-y-2 text-slate-300">
-        <div class="px-3 py-2 rounded-lg hover:bg-slate-800">Customers</div>
+        <div class="px-3 py-2 rounded-lg hover:bg-slate-800">
+          <a
+            routerLink="/customers"
+            routerLinkActive="bg-blue-600 text-white"
+            class="block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 transition-colors"
+          >
+            Customers
+          </a>
+        </div>
 
         <div class="px-3 py-2 rounded-lg hover:bg-slate-800">Accounts</div>
       </div>
